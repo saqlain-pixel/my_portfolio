@@ -22,7 +22,7 @@ A modern, responsive portfolio website built with Next.js, featuring a contact f
 
 ## 📧 Contact Form
 
-The contact form sends emails directly to `saqlainkharal39@gmail.com` using EmailJS integration.
+The contact form sends emails directly to `saqlainkhursheed39@gmail.com` using EmailJS integration.
 
 ## 🚀 Getting Started
 
