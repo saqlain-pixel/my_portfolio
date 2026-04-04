@@ -6,7 +6,7 @@ A modern, responsive portfolio website built with Next.js, featuring a contact f
 
 - **Modern Design**: Clean, professional UI with dark theme
 - **Responsive**: Works perfectly on all devices
-- **Contact Form**: Direct email integration to saqlainkharal39@gmail.com
+- **Contact Form**: Direct email integration to saqlainkhursheed39@gmail.com
 - **Smooth Animations**: Framer Motion animations
 - **Performance Optimized**: Fast loading and SEO friendly
 - **About Page**: Detailed information about skills and experience
@@ -41,9 +41,7 @@ npm run dev
 
 ## 📱 Contact
 
-- **Email**: saqlainkharal39@gmail.com
-- **GitHub**: [@saqi-dev-cell](https://github.com/saqi-dev-cell)
-
+- **Email**: saqlainkhursheed@gmail.com
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
